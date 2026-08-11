@@ -1,0 +1,7 @@
+# Install these into the existing CUDA-enabled Kraken environment.
+kraken[augment]==6.0.0
+lightning==2.4.0
+rich==13.9.4
+gradio==6.20.0
+pytest==9.1.1
+mypy==2.3.0
